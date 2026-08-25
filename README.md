@@ -26,7 +26,7 @@
   <!-- LIVE DEMO -->
   <p>
     🌐 <b>Live Demo:</b>
-    <a href="https://3d-milkyway-explorer.vercel.app/" target="_blank">
+    <a href="https://space-verse.vercel.app/" target="_blank">
       Try it on Vercel
     </a>
   </p>
